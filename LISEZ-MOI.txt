@@ -1,0 +1,35 @@
+TOUT VA BIEN !
+
+LANCER LE JEU
+1. Mac, téléphones et tablette sur le même Wi-Fi. Pas le Wi-Fi « invités » : il empêche souvent les appareils de se voir.
+2. Double-clique sur « Lancer le jeu.command ». La première fois, macOS bloque le fichier : va dans Réglages Système, Confidentialité et sécurité, tout en bas, « Ouvrir quand même ».
+3. Si le Mac demande d'autoriser les connexions entrantes, dis oui. Sinon les téléphones ne pourront pas entrer.
+4. Deux pages s'ouvrent : la régie et la télé. Mets la page télé sur ta télé (câble HDMI conseillé) et clique dessus : le son et le plein écran s'allument. La touche F remet le plein écran.
+5. Tout le monde vise le QR code de la télé. La tablette vise le sien, dans la régie. Sans tablette, l'épreuve passe sur le téléphone du joueur désigné.
+6. Le premier téléphone entré est le chef : il a « Commencer la partie », « Pause » et « Étape suivante ». Entre en premier.
+
+AVANT LE 31
+- Lance le jeu une fois avec internet : la 3D et les polices se téléchargent, puis restent sur le Mac.
+- Fais une partie d'essai avec des robots : bouton « Ajouter un robot » dans la régie. Il faut 5 joueurs au minimum, robots compris.
+
+TES SONS
+- Dossier « voix » : la voix de Johnny. La liste et les noms sont dans « Répliques de Johnny.txt ».
+- Dossier « musique » : generique.mp3 (ta chanson, jouée en entier à la première partie), court.mp3 (version courte pour les parties suivantes), suspense.mp3 et debat.mp3. Tout est facultatif.
+
+CHANGER LES MOTS ET LES QUESTIONS
+Tout est dans contenu.js. Garde les guillemets et les virgules. Relance le jeu après.
+
+EN CAS DE PÉPIN
+- Un téléphone s'est éteint ou a fermé la page : il revise le QR code, il retrouve sa place.
+- Quelqu'un doit partir : « Retirer » dans la régie.
+- Une étape bloque : « Étape suivante ».
+- Ne ferme pas la fenêtre noire du Terminal pendant la soirée.
+
+EN LIGNE (RENDER)
+1. Le dossier doit être dans un dépôt GitHub privé, avec serveur.js à la racine.
+2. Sur render.com : connecte-toi avec GitHub, « New », « Blueprint », choisis le dépôt. Render lit render.yaml tout seul.
+3. Il demande CODE : invente un code pour la régie. Garde-le pour toi, il donne aussi accès à la tablette, donc aux mots secrets.
+4. Télé : ton-adresse/tele. Régie : ton-adresse/regie. Les invités visent le QR code de la télé, en 4G ou en Wi-Fi.
+5. L'offre gratuite s'endort sans visite : ouvre la télé cinq minutes avant la soirée et laisse-la ouverte.
+6. Les voix et la musique : ajoute-les dans le dépôt, Render se met à jour. Jamais pendant une partie, ça la coupe.
+Plan B : si internet lâche le soir même, « Lancer le jeu.command » marche toujours sur le Mac.

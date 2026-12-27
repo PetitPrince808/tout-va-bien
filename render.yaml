@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: tout-va-bien
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: "true"
+    startCommand: node serveur.js
+    healthCheckPath: /vivant
+    envVars:
+      - key: CODE
+        sync: false

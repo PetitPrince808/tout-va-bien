@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tout va bien ! La tablette</title><link rel="stylesheet" href="/polices.css"><link rel="stylesheet" href="/commun.css">
+<style>
+body{height:100dvh;display:flex;flex-direction:column;background:var(--rose) repeating-linear-gradient(115deg,#ff2f86 0 90px,#ff4895 90px 180px);overflow:hidden}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 24px;font-weight:600;font-size:22px}.chrono{font-family:Shrikhand,Georgia,serif;font-size:52px;line-height:1}.chrono.urgent{color:#fff}
+main{flex:1;min-height:0;display:grid;place-items:center;padding:0 24px 24px}.bloc{display:flex;flex-direction:column;gap:20px;max-width:720px;width:100%;text-align:center;font-size:24px}.bloc.large{max-width:1100px;height:100%}.bloc h1{font-size:clamp(44px,8vw,88px)}.bloc h2{font-size:clamp(28px,4.4vw,46px)}.bt{font-size:26px;min-height:76px}
+.motgeant{font-size:clamp(64px,13vw,150px)!important;overflow-wrap:anywhere}.feuille{--c:min(100dvh - 190px,100vw - 250px);background:#fff;border-radius:24px;touch-action:none;width:calc(var(--c));height:calc(var(--c));margin:0 auto;flex:none}.bloc.large>.feuille{--c:min(100dvh - 290px,100vw - 60px)}.bt.rose{background:var(--creme)}.bloc.large h2{order:-2}.ligne{order:-1}
+.planche{flex:1;min-height:0;display:flex;gap:18px;justify-content:center}.outils{display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center}.coul{width:58px;height:58px;border-radius:50%;border:5px solid #fff6e4;cursor:pointer}.coul.on{border-color:var(--encre);transform:scale(1.12)}.bt.petit{width:auto;min-height:58px;font-size:20px;padding:8px 18px}
+.ligne{display:flex;gap:14px}.ligne .bt{width:auto}.fils{flex:1;min-height:0;display:grid;gap:10px;grid-auto-rows:1fr}.fil{display:grid;grid-template-columns:44px 1fr 130px;align-items:center;gap:18px;border:6px solid transparent;border-radius:18px;background:var(--creme);padding:2px 20px;font-size:26px;text-align:left;cursor:pointer}.fil[disabled]{opacity:.55}.fil i{height:22px;border-radius:12px;box-shadow:0 0 0 2px #1d102433}.fil.sur{border-color:var(--rouge)}.fil.sur span{font-size:0}.fil.sur span::after{content:'Couper ?';font-size:24px;font-weight:600;color:#a10d1b}
+@media(orientation:portrait){.planche{flex-direction:column}.outils{flex-direction:row;flex-wrap:wrap}.feuille{--c:min(100dvh - 330px,100vw - 48px)}}
+</style></head><body><header><span id="q">La tablette</span><span class="chrono" data-chrono></span></header><main id="m"></main>
+<script type="module">
+import { $, h, post, flux, regle, ecransTab } from '/commun.js';
+const code = new URLSearchParams(location.search).get('code') || ''; let V, sig = ''; const act = o => post('/tablette-action', { cle: V.cle, code, ...o }), veille = () => h('div', { class: 'bloc' }, h('h1', {}, 'Tout va bien !'), h('p', {}, 'Laisse la tablette sur le plateau. Elle t\'appellera.'));
+flux('type=tablette&code=' + encodeURIComponent(code), v => { V = v; regle(v); const { reste, joueur, ...e } = v.ecran; $('q').textContent = joueur ? joueur.nom : 'La tablette'; const s = JSON.stringify([v.cle, e]); if (s == sig) return; sig = s; $('m').replaceChildren((ecransTab[e.ecran] || veille)(e, act)) });
+</script></body></html>

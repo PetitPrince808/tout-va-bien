@@ -1,0 +1,177 @@
+LES RÉPLIQUES DE JOHNNY
+
+Un fichier par réplique, en mp3, wav ou m4a, avec exactement le nom écrit au-dessus.
+Tout va dans le dossier « voix ». Une réplique sans fichier s’affiche seulement à l’écran :
+tu peux donc commencer par les plus importantes et compléter après.
+Les plus entendues : trappe, vote, debat, reussi, rate, innocent, acteur, noir, fin_acteurs.
+
+accueil-1.mp3
+Bienvenue dans « Tout va bien ! », le seul jeu télé où personne n'a demandé à venir !
+
+accueil-2.mp3
+Installez-vous ! Et ne quittez pas votre siège… la production s'en chargera.
+
+accueil-3.mp3
+Trente ans que j'attends ce soir ! Vingt-neuf, si on compte la suspension.
+
+contrat-1.mp3
+En vous asseyant dans ce canapé, vous avez signé un contrat. Personne ne l'a lu. C'est dommage.
+
+contrat-2.mp3
+Regardez votre téléphone. Seuls. Et faites une tête normale. Non… normale.
+
+equipe-1.mp3
+Voici nos prochains volontaires ! Ils n'ont rien demandé, c'est ça qui est beau.
+
+equipe-2.mp3
+J'appelle sur le plateau… des gens formidables. Enfin, des gens.
+
+equipe-3.mp3
+On les applaudit ! Pour certains, c'est la dernière fois.
+
+mot-1.mp3
+Un mot à deviner, un seul mot d'indice chacun. Et à la fin, l'un de vous sera tout seul.
+
+dessin-1.mp3
+Dessine ce que tu lis, devine ce que tu vois. Picasso a commencé comme ça. Il a mieux fini.
+
+bombe-1.mp3
+Une bombe est accrochée à ma moumoute. Dites-lui quel fil couper. Vite. Elle est en location !
+
+compte-1.mp3
+Comptez jusqu'à quinze. Jamais deux à la fois, jamais deux fois de suite le même. Ma mère y arrive.
+
+chaine-1.mp3
+Cinq bonnes réponses d'affilée. Une erreur, et on repart à zéro. Comme moi en 1994.
+
+canape-1.mp3
+On a posé des questions au canapé. À vous de deviner ce qu'il a répondu !
+
+reussi-1.mp3
+Réussi ! L'audimat grimpe ! On a dû réveiller quelqu'un !
+
+reussi-2.mp3
+Bravo ! Même le technicien a levé les yeux de son sandwich !
+
+reussi-3.mp3
+Magnifique ! Le public vous aime ! Il va donc pouvoir éliminer quelqu'un.
+
+rate-1.mp3
+Raté. L'audimat s'effondre. Même ma mère a changé de chaîne.
+
+rate-2.mp3
+C'était… comment dire… C'était mauvais.
+
+rate-3.mp3
+Aïe. La production vient de poser son café. C'est jamais bon signe.
+
+debat-1.mp3
+Le public a la parole. Accusez, mentez, pleurez. Mais faites court, on a une page de pub.
+
+debat-2.mp3
+C'est l'heure de vous dire vos quatre vérités. Ou quatre mensonges, on ne vérifie pas.
+
+debat-3.mp3
+Il y a un traître parmi vous. Et il trouve mes blagues très drôles. C'est suspect.
+
+vote-1.mp3
+Votez ! C'est anonyme… pour l'instant.
+
+vote-2.mp3
+Prenez vos téléphones. Et votre courage.
+
+egalite-1.mp3
+Égalité ! On recommence, et cette fois, mettez-y de la haine.
+
+sondage-1.mp3
+La production souhaite recueillir votre avis. Il sera traité avec le plus grand mépris.
+
+sondage-2.mp3
+Petit sondage. Lequel doit partir ? Répondez vite, le stagiaire a froid.
+
+decision-1.mp3
+La production a pris sa décision. Je n'ai pas le droit de pleurer, c'est dans mon contrat.
+
+decision-2.mp3
+On me dit dans l'oreillette que… ah. Ah oui. D'accord.
+
+trappe-1.mp3
+Je l'aimais bien. Enfin… ça va.
+
+trappe-2.mp3
+Une personne exceptionnelle. On ne la reverra jamais.
+
+trappe-3.mp3
+Allez, salut la compagnie !
+
+trappe-4.mp3
+Ne le prenez pas personnellement. Prenez-le verticalement.
+
+innocent-1.mp3
+Innocent. Bon. Tout le monde fait des erreurs. Surtout vous.
+
+innocent-2.mp3
+C'était un innocent ! On ne va pas remonter le chercher, on n'a plus d'échelle.
+
+innocent-3.mp3
+Innocent… À part ça, tout va bien !
+
+acteur-1.mp3
+C'était un traître ! Et dire que je lui ai prêté mon peigne !
+
+acteur-2.mp3
+Un Acteur ! Mauvais acteur, d'ailleurs. Je m'y connais.
+
+vendu-1.mp3
+Innocent… MAIS VENDU ! Il travaillait pour eux ! Ah, la belle mentalité !
+
+rancune-1.mp3
+Une clause en petits caractères ! La personne a le droit d'emmener quelqu'un. C'est convivial.
+
+lien-1.mp3
+Ces deux-là étaient liés par contrat. C'est beau, l'amitié. C'est surtout vertical.
+
+courrier-1.mp3
+Vous avez du courrier. Pour la plupart, ce sera décevant.
+
+telephone-1.mp3
+… C'est lui. Le Producteur. Il ne m'a jamais appelé, moi.
+
+telephone-2.mp3
+Personne ne bouge. C'est le Producteur. Redressez-vous.
+
+apres_appel-1.mp3
+Alors ? Il vous a dit quoi ? … Et pourquoi vous souriez ?
+
+apres_appel-2.mp3
+Raccroché. Tout le monde veut savoir. Moi le premier, je dois encore deux loyers.
+
+repechage-1.mp3
+Le public a voté ! Avec cent quatre pour cent des voix… quelqu'un remonte !
+
+nomines-1.mp3
+Votre horoscope est excellent. La chaîne vous laisse donc choisir deux personnes. Le public éliminera l'une des deux.
+
+decouvert-1.mp3
+Panne d'anonymat ! Le stagiaire a débranché la mauvaise prise : tous les votes s'affichent à l'écran.
+
+coupure-1.mp3
+Mauvaise nouvelle, un annonceur a payé. Le débat est coupé en deux. On remercie les yaourts Mollo.
+
+intouchable-1.mp3
+Ah. On me dit que cette personne a… un arrangement avec la production. Intouchable.
+
+finale-1.mp3
+Mesdames et messieurs… la Grande Finale. On n'a plus de budget, plus de public, et il reste au moins un traître.
+
+noir-1.mp3
+Est-ce que… tout va bien ?
+
+fin_candidats-1.mp3
+Il ne reste aucun traître ! Tout va bien ! Tout va VRAIMENT bien ! … Je ne sais pas quoi faire de mes mains.
+
+fin_acteurs-1.mp3
+Vous lui faisiez confiance. Tous. Bonne nuit.
+
+palmares-1.mp3
+Et maintenant, les récompenses ! Elles ne valent rien, comme moi en 2003.

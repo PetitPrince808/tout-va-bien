@@ -1,0 +1,1 @@
+{ "name": "tout-va-bien", "version": "1.0.0", "private": true, "main": "serveur.js", "scripts": { "start": "node serveur.js" }, "engines": { "node": ">=20" } }
