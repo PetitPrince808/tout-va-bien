@@ -6,7 +6,7 @@ LANCER LE JEU
 3. Si le Mac demande d'autoriser les connexions entrantes, dis oui. Sinon les téléphones ne pourront pas entrer.
 4. Deux pages s'ouvrent : la régie et la télé. Mets la page télé sur ta télé (câble HDMI conseillé) et clique dessus : le son et le plein écran s'allument. La touche F remet le plein écran.
 5. Tout le monde vise le QR code de la télé. La tablette vise le sien, dans la régie. Sans tablette, l'épreuve passe sur le téléphone du joueur désigné.
-6. Le premier téléphone entré est le chef : il a « Commencer la partie », « Pause » et « Étape suivante ». Entre en premier.
+6. Le premier téléphone entré est le chef : il a « Commencer la partie », « Pause » et « Passer l’étape ». Entre en premier.
 
 AVANT LE 31
 - Lance le jeu une fois avec internet : la 3D et les polices se téléchargent, puis restent sur le Mac.
