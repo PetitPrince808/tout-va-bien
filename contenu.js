@@ -2,97 +2,147 @@
 exports.MOTS = `girafe,violon,dentiste,pirate,pingouin,camping,vampire,ascenseur,mariage,sous-marin,parapluie,tondeuse,karaoké,igloo,cactus,fantôme,volcan,trottinette,barbecue,momie,cirque,aspirateur,boussole,coiffeur,crocodile,déménagement,escargot,fondue,grenier,hélicoptère,jardinier,kangourou,licorne,marionnette,ninja,orchestre,pyramide,robot,sorcière,télésiège,vaisselle,cascadeur,moustique,parachute,sauna,épouvantail,tatouage,toboggan,belle-mère,péage,horoscope,chaussette,perruque,discothèque,naufrage,facteur,tracteur,carnaval,bouée,plongeoir`.split(',');
 
 exports.DESSINS = `girafe,parachute,sirène,barbecue,fusée,escargot,sapin,pirate,dinosaure,vélo,pingouin,château,baleine,cactus,fantôme,guitare,parapluie,tortue,volcan,crocodile,hélicoptère,bonhomme de neige,ananas,éléphant,moto,phare,toilettes,brouette,hérisson,requin,pyramide,tondeuse,extraterrestre,flamant rose,camping-car,chaussette,vampire,canapé,marteau,pieuvre,moulin,chameau`.split(',');
-
-exports.QUESTIONS = `Combien de pattes a une araignée ?|Huit
-De quelle couleur est la boîte noire d'un avion ?|Orange
-Quelle est la capitale de l'Australie ?|Canberra
-Combien de dents a un adulte, dents de sagesse comprises ?|32
-Combien de côtés a un hexagone ?|Six
-Quels mois de l'année ont 28 jours ?|Tous !
-Combien de minutes dans deux heures et demie ?|150
-Comment s'appelle la femelle du cheval ?|La jument
-Comment s'appelle le petit de la vache ?|Le veau
-Combien de cartes dans un jeu de poker, sans les jokers ?|52
-Avec quel fruit fait-on un pruneau ?|La prune
-Quel légume sec est la base du houmous ?|Le pois chiche
-Quel fruit est la base du guacamole ?|L'avocat
-Combien de zéros dans un million ?|Six
-Le lendemain d'avant-hier, c'est quel jour ?|Hier
-Quelle planète est la plus proche du Soleil ?|Mercure
-Quelle est la plus grande planète du système solaire ?|Jupiter
-Combien de joueurs par équipe sur un terrain de handball ?|Sept
-Combien de joueurs par équipe sur un terrain de basket ?|Cinq
-Quelle est la monnaie du Japon ?|Le yen
-Quelle couleur obtient-on avec du bleu et du jaune ?|Vert
-Quelle couleur obtient-on avec du rouge et du jaune ?|Orange
-Quel gaz est le plus présent dans l'air qu'on respire ?|L'azote
-Dans quelle ville se trouve la tour de Pise ?|À Pise
-Quel est le plus long fleuve de France ?|La Loire
-Quel est le plus haut sommet des Alpes ?|Le mont Blanc
-Quel département porte le numéro 13 ?|Les Bouches-du-Rhône
-Quel département porte le numéro 29 ?|Le Finistère
-Quelle ville est surnommée la Ville rose ?|Toulouse
-Quelle est la capitale du Portugal ?|Lisbonne
-Quelle est la capitale du Canada ?|Ottawa
-Quelle est la capitale de la Turquie ?|Ankara
-Combien font 7 fois 8 ?|56
-Combien font 9 fois 6 ?|54
-Combien font 12 fois 12 ?|144
-Combien font 100 moins 37 ?|63
-Quel jour est-on trois jours après vendredi ?|Lundi
-Quel est le huitième mois de l'année ?|Août
-Combien de pattes a une mouche ?|Six
-Le dauphin est-il un poisson ?|Non, un mammifère
-Avec le lait de quel animal fait-on le roquefort ?|La brebis
-Combien de cordes a une guitare classique ?|Six
-Combien de cordes a un violon ?|Quatre
-Combien de touches a un piano classique ?|88
+// La Chaîne : culture générale en cinq niveaux. Le niveau suit la série en cours : la première question est abordable, la cinquième fait mal.
+// Une ligne = question|réponse. Pas de guillemet ` dans les textes.
+exports.QUESTIONS = [
+  // Niveau 1
+  `Quelle est la capitale du Portugal ?|Lisbonne
 Qui a peint la Joconde ?|Léonard de Vinci
-Dans quel pays se trouve le Machu Picchu ?|Au Pérou
+Quelle planète est surnommée la planète rouge ?|Mars
+Quel océan sépare la France des États-Unis ?|L'Atlantique
 Dans quel pays se trouve le Taj Mahal ?|En Inde
+Qui a écrit « Les Misérables » ?|Victor Hugo
+Dans quel pays se trouve le Machu Picchu ?|Au Pérou
+Quelle est la monnaie du Japon ?|Le yen
 Quelle langue parle-t-on au Brésil ?|Le portugais
-Quel métal est liquide à température ambiante ?|Le mercure
-Quel est le symbole chimique de l'or ?|Au
-Quel est le plus grand os du corps humain ?|Le fémur
-Sur le drapeau italien, quelle couleur est à gauche ?|Vert
-Comment s'appelle le bébé de la grenouille ?|Le têtard
-Comment s'appelle la femelle du cerf ?|La biche
-Comment s'appelle le mâle de la chèvre ?|Le bouc
-Quel est le pluriel de « festival » ?|Festivals
-Quel est le pluriel de « bijou » ?|Bijoux, avec un x
-Dans quel sport fait-on un ace ?|Au tennis
-Combien de quilles au bowling ?|Dix
-Combien de trous sur un parcours de golf classique ?|18
-Combien de cases sur un échiquier ?|64
-Sur un dé, que valent deux faces opposées additionnées ?|Sept
-Quelle est la cinquième lettre de l'alphabet ?|E
-En quelle année a-t-on marché sur la Lune ?|1969
-En quelle année le mur de Berlin est-il tombé ?|1989
-Combien de jours dans une année bissextile ?|366
-Quelle est la date de la Saint-Valentin ?|Le 14 février
-Combien de nains accompagnent Blanche-Neige ?|Sept
-Dans quelle ville se trouve le Colisée ?|À Rome
-Combien d'États comptent les États-Unis ?|50
+Quelle est la capitale de l'Égypte ?|Le Caire
+Quel légume sec est la base du houmous ?|Le pois chiche
+Quel détective habite au 221B Baker Street ?|Sherlock Holmes
+Qui a écrit « Roméo et Juliette » ?|Shakespeare
+Quelle est la capitale de la Grèce ?|Athènes
+Quel pays a offert la statue de la Liberté aux États-Unis ?|La France
+Dans quelle ville se trouve la Sagrada Família ?|Barcelone
+Quel empereur a été battu à Waterloo ?|Napoléon
 Quel est le plus grand océan du monde ?|Le Pacifique
-Un kilo de plumes ou un kilo de plomb : lequel est le plus lourd ?|Pareil !
-Combien de centimètres dans deux mètres et demi ?|250
-Sur quel continent se trouve l'Égypte ?|En Afrique
-Combien d'heures dans deux jours ?|48
-Quel légume fait pleurer quand on l'épluche ?|L'oignon
-Combien de lettres dans l'alphabet ?|26
-Quel animal est le plus grand du monde ?|La baleine bleue
+Quelle ville est surnommée la Ville rose ?|Toulouse
+Qui chantait « Thriller » ?|Michael Jackson
+De quel instrument jouait Chopin ?|Du piano
+Quel fromage met-on dans une tartiflette ?|Le reblochon
+Dans quel pays se trouve Marrakech ?|Au Maroc
+Quel roi était surnommé le Roi-Soleil ?|Louis XIV
+Quel est le plus haut sommet du monde ?|L'Everest
+Quel paquebot a coulé en 1912 après avoir heurté un iceberg ?|Le Titanic
+Dans quelle ville se trouve le Colisée ?|À Rome
+Combien d'anneaux y a-t-il sur le drapeau olympique ?|Cinq
+Quel alcool met-on dans un mojito ?|Du rhum
 Quel est l'animal terrestre le plus rapide ?|Le guépard
-Quelle fleur donne ses graines à l'huile de tournesol ?|Le tournesol
-Combien de bras a une pieuvre ?|Huit
-Quel arbre donne des glands ?|Le chêne
-De quelle couleur est un rubis ?|Rouge
-De quelle couleur est une émeraude ?|Verte
-Combien de saisons dans une année ?|Quatre
-Quelle mer borde Marseille ?|La Méditerranée
-Quelle mer sépare la France de l'Angleterre ?|La Manche
-Dans quelle ville se trouve la statue de la Liberté la plus célèbre ?|New York
-Quel est le contraire de « horizontal » ?|Vertical
-Combien de secondes dans cinq minutes ?|300`.split('\n').map(l => l.split('|'));
+Sur quelle surface se joue Roland-Garros ?|La terre battue
+Quel est le plus haut sommet des Alpes ?|Le mont Blanc`,
+  // Niveau 2
+  `En quelle année le mur de Berlin est-il tombé ?|1989
+Qui a marché le premier sur la Lune ?|Neil Armstrong
+Quelle est la capitale du Canada ?|Ottawa
+Quel est le plus long fleuve de France ?|La Loire
+Qui a peint « Guernica » ?|Picasso
+Quelle est la plus grande planète du système solaire ?|Jupiter
+Qui a écrit « Le Petit Prince » ?|Antoine de Saint-Exupéry
+Avec le lait de quel animal fait-on le roquefort ?|La brebis
+Quel jour de 1789 a-t-on pris la Bastille ?|Le 14 juillet
+Quel groupe chante « Bohemian Rhapsody » ?|Queen
+Qui a écrit « L'Avare » ?|Molière
+Quel métal est liquide à température ambiante ?|Le mercure
+De quel pays Reykjavik est-elle la capitale ?|L'Islande
+Quelle langue parle-t-on en Autriche ?|L'allemand
+Qui a réalisé « E.T. l'extraterrestre » ?|Steven Spielberg
+Combien de cordes a un violon ?|Quatre
+Quelle épice est la plus chère du monde ?|Le safran
+Avec quel fruit fait-on le calvados ?|La pomme
+Dans quelle ville remet-on la Palme d'or ?|À Cannes
+Quelle est la capitale de la Norvège ?|Oslo
+Quel pays a gagné la Coupe du monde de football en 2018 ?|La France
+Quelle sauce fait-on avec du basilic, des pignons et du parmesan ?|Le pesto
+Quel fleuve traverse Londres ?|La Tamise
+Quelle est la capitale de l'Argentine ?|Buenos Aires
+Quel peintre s'est coupé l'oreille ?|Vincent van Gogh
+Quelle est la capitale de l'Irlande ?|Dublin
+Dans quel sport peut-on faire un « strike » avec dix quilles ?|Au bowling
+En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?|1969`,
+  // Niveau 3
+  `Quelle est la capitale de l'Australie ?|Canberra
+Quelle planète est la plus proche du Soleil ?|Mercure
+Dans quel pays se trouve le Kilimandjaro ?|En Tanzanie
+Quel est le dieu romain de la mer ?|Neptune
+Qui a découvert la pénicilline ?|Alexander Fleming
+En quelle année la tour Eiffel a-t-elle été inaugurée ?|1889
+Quel gaz est le plus présent dans l'air ?|L'azote
+Qui a peint « Le Cri » ?|Edvard Munch
+Qui a écrit « L'Étranger » ?|Albert Camus
+Quel est le symbole chimique de l'or ?|Au
+Quel est l'os le plus long du corps humain ?|Le fémur
+Qui a composé « Les Quatre Saisons » ?|Vivaldi
+Qui a été la première femme à recevoir un prix Nobel ?|Marie Curie
+Dans quel pays se trouvent les temples d'Angkor ?|Au Cambodge
+Qui a écrit « Germinal » ?|Émile Zola
+Quelle bataille François Ier a-t-il gagnée en 1515 ?|Marignan
+Combien d'étoiles y a-t-il sur le drapeau européen ?|Douze
+Qui a réalisé « Pulp Fiction » ?|Quentin Tarantino
+Quelle est la capitale du Maroc ?|Rabat
+Quelle est la capitale du Brésil ?|Brasília
+Quel sculpteur a créé « Le Penseur » ?|Auguste Rodin
+Quel organe fabrique l'insuline ?|Le pancréas
+Qui a peint « Les Nymphéas » ?|Claude Monet
+Quel philosophe a écrit « Je pense, donc je suis » ?|Descartes
+Qui a mis au point l'imprimerie en Europe au XVe siècle ?|Gutenberg
+Quel naturaliste a écrit « L'Origine des espèces » ?|Charles Darwin`,
+  // Niveau 4
+  `Qui a assassiné Henri IV ?|Ravaillac
+Combien d'os compte le squelette d'un adulte ?|206
+Qui a peint « La Naissance de Vénus » ?|Botticelli
+Quelle est la capitale de la Nouvelle-Zélande ?|Wellington
+Qui a écrit « Le Rouge et le Noir » ?|Stendhal
+Quel détroit sépare l'Espagne du Maroc ?|Gibraltar
+Dans quelle ville ont eu lieu les premiers Jeux olympiques modernes, en 1896 ?|Athènes
+Qui a composé le « Boléro » ?|Maurice Ravel
+Quel est le lac le plus profond du monde ?|Le lac Baïkal
+Qui a composé « La Flûte enchantée » ?|Mozart
+Qui a écrit « 1984 » ?|George Orwell
+Quel est le dieu grec du vin ?|Dionysos
+Quelle est la capitale du Vietnam ?|Hanoï
+Quelle est l'unité de la résistance électrique ?|L'ohm
+Dans quelle ville Jeanne d'Arc a-t-elle été brûlée ?|À Rouen
+Qui a écrit « Les Fleurs du mal » ?|Baudelaire
+Quelle est la monnaie de la Pologne ?|Le zloty
+Qui a réalisé « Psychose » ?|Alfred Hitchcock
+En quelle année la peine de mort a-t-elle été abolie en France ?|1981
+Combien de cœurs a une pieuvre ?|Trois
+Quel général a traversé les Alpes avec des éléphants ?|Hannibal
+Dans quel pays se trouve la cité de Pétra ?|En Jordanie
+Quel roi a signé l'édit de Nantes ?|Henri IV
+Qui a réalisé « Le Parrain » ?|Francis Ford Coppola`,
+  // Niveau 5
+  `En quelle année Constantinople est-elle tombée aux mains des Ottomans ?|1453
+Quel peintre autrichien a peint « Le Baiser », tout en doré ?|Gustav Klimt
+Autour de quelle planète tourne la lune Titan ?|Saturne
+De quel explorateur vient le nom de l'Amérique ?|Amerigo Vespucci
+Quelle est la capitale de la Mongolie ?|Oulan-Bator
+Quel élément chimique a pour symbole K ?|Le potassium
+Quel est le plus haut sommet d'Amérique du Sud ?|L'Aconcagua
+Qui a peint « Le Radeau de la Méduse » ?|Géricault
+Qui a écrit « Crime et Châtiment » ?|Dostoïevski
+Qui a composé l'opéra « Carmen » ?|Georges Bizet
+Quelle reine était l'épouse du pharaon Akhenaton ?|Néfertiti
+Qui était le dernier tsar de Russie ?|Nicolas II
+Qui a écrit « Cent ans de solitude » ?|Gabriel García Márquez
+Dans quelle ville John F. Kennedy a-t-il été assassiné ?|Dallas
+Qui a été la première femme dans l'espace ?|Valentina Terechkova
+Quel est le plus petit os du corps humain ?|L'étrier, dans l'oreille
+Qui a écrit « La Métamorphose » ?|Franz Kafka
+Qui a fondé la Croix-Rouge ?|Henri Dunant
+Qui a écrit « À la recherche du temps perdu » ?|Marcel Proust
+Quelle est la capitale du Kazakhstan ?|Astana
+Quel traité a partagé l'empire de Charlemagne en 843 ?|Le traité de Verdun
+Quel architecte a dessiné la pyramide du Louvre ?|Ieoh Ming Pei`
+].map(t => t.split('\n').map(l => l.split('|')));
 
 
 exports.CONTRATS = {

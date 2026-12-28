@@ -1,4 +1,6 @@
 // Ce que partagent le téléphone et la tablette.
+// Un élément absent (null, undefined, false) ne doit jamais s'écrire à l'écran : le navigateur afficherait le mot « null ».
+for (const m of ['append', 'prepend', 'replaceChildren']) { const natif = Element.prototype[m]; Element.prototype[m] = function (...k) { return natif.apply(this, k.filter(x => x != null && x !== false && x !== true)) } }
 export const $ = i => document.getElementById(i);
 export const typo = s => s.replace(/ ([!?:;»%])/g, '\u202f$1').replace(/« /g, '«\u00a0').replace(/'/g, '’');
 export const h = (t, a = {}, ...k) => { const e = document.createElement(t); for (const [n, v] of Object.entries(a)) { if (v == null || v === false) continue; if (n.startsWith('on')) e[n] = v; else if (n == 'class') e.className = v; else e.setAttribute(n, v === true ? '' : v) } k.flat().forEach(x => x != null && x !== false && e.append(typeof x == 'string' ? typo(x) : x)); return e };
