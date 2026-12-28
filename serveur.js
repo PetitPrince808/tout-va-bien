@@ -2,7 +2,7 @@
 const http = require('http'), fs = require('fs'), os = require('os'), path = require('path'), crypto = require('crypto');
 const C = require('./contenu.js'), qr = require('./qr.js');
 const VITE = +(process.env.VITE || 1), PORT0 = +(process.env.PORT || 8080), RAC = __dirname;
-const DUREE = { roles: 45, equipe: 10, regle: 14, motIndice: 25, motReponse: 30, dessin: 35, devine: 30, memo: 9, bombe: 60, compte: 90, chaine: 120, canapeVote: 20, canapeReponse: 30, resultat: 9, debat: 90, vote: 25, revote: 15, sondage: 15, decision: 7, trappe: 13, verdict: 9, rancune: 18, courrier: 10, sonnerie: 7, appel: 25, apresAppel: 30, repechage: 11, happening: 9, nomination: 25, finaleIntro: 9, finaleDebat: 120, finaleVote: 35, noir: 8, fin: 16, palmares: 40 };
+const DUREE = { roles: 45, equipe: 10, regle: 14, motIndice: 25, motReponse: 30, dessin: 35, devine: 30, memo: 9, bombe: 60, compte: 90, chaine: 120, resultat: 9, debat: 90, vote: 25, revote: 15, sondage: 15, decision: 7, trappe: 13, verdict: 9, rancune: 18, courrier: 10, sonnerie: 7, appel: 25, apresAppel: 30, repechage: 11, happening: 9, nomination: 25, finaleIntro: 9, finaleDebat: 120, finaleVote: 35, noir: 8, fin: 16, palmares: 40 };
 
 const hasard = a => a[Math.floor(Math.random() * a.length)], melange = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1));[a[i], a[j]] = [a[j], a[i]] } return a };
 const attends = ms => new Promise(r => setTimeout(r, ms / VITE)), id6 = () => crypto.randomBytes(6).toString('hex');
@@ -11,7 +11,7 @@ const lev = (a, b) => { let p = [...Array(b.length + 1).keys()]; for (let i = 1;
 const pareil = (a, b) => { a = simple(a); b = simple(b); if (!a) return false; return a == b || a == b + 's' || a + 's' == b || (b.length >= 5 && lev(a, b) <= 1) || (b.length >= 9 && lev(a, b) <= 2) };
 
 // ---------- état
-const G = { joueurs: [], scene: null, cle: 0, fin: 0, pause: false, saut: false, epoque: 0, enJeu: false, tour: 0, tours: 0, audimat: 12, chutes: 0, duree: 0, partie: 0, dejaVu: { mot: [], dessin: [], question: [], canape: [] } };
+const G = { joueurs: [], scene: null, cle: 0, fin: 0, pause: false, saut: false, epoque: 0, enJeu: false, tour: 0, tours: 0, audimat: 12, chutes: 0, duree: 0, partie: 0, dejaVu: { mot: [], dessin: [], question: [] } };
 const clients = new Set(); let tabletteLe = 0;
 const J = id => G.joueurs.find(p => p.id == id), vivants = () => G.joueurs.filter(p => p.vivant), jouants = () => G.joueurs.filter(p => p.joue && !p.parti), acteurs = () => vivants().filter(p => p.camp == 'acteur'), candidats = () => vivants().filter(p => p.camp == 'candidat');
 const carte = p => p && ({ id: p.id, nom: p.nom, photo: p.photo ? `/photo/${p.id}?${p.photoV}` : null, vivant: !!p.vivant, coul: p.coul });
@@ -56,8 +56,8 @@ const robots = (scene, sec) => { if (!scene.robot) return; const cle = G.cle; fo
 const parle = (type, rep, sec, tele = {}, plus = {}) => phase({ type, tele: () => ({ dit: rep, ...tele }), ...plus }, sec);
 
 const TOURS = n => n <= 8 ? 3 : n <= 10 ? 4 : 5, NBA = n => n <= 7 ? 1 : 2;
-const EPREUVES = { mot: 'Le Mot', dessin: 'Le Dessin', bombe: 'La Bombe', compte: 'Le Compte', chaine: 'La Chaîne', canape: 'Le Canapé a parlé' };
-const REGLES = { mot: 'Chacun découvre le mot à son tour et donne un seul mot d\'indice. Le dernier répond seul.', dessin: 'Le premier dessine, le suivant devine, et ainsi de suite. Il faut retomber sur le mot du départ.', bombe: 'Chacun a un bout du mode d\'emploi. Dites-lui quel fil couper.', compte: 'Comptez de 1 à 15 à voix haute, les yeux fermés. Jamais deux en même temps, jamais deux fois de suite le même.', chaine: 'Cinq bonnes réponses d\'affilée. Une erreur, et on repart à zéro.', canape: 'Ceux qui sont restés assis donnent leur avis en secret. L\'équipe devine l\'avis le plus choisi. Il faut trouver deux fois sur trois.' };
+const EPREUVES = { mot: 'Le Mot', dessin: 'Le Dessin', bombe: 'La Bombe', compte: 'Le Compte', chaine: 'La Chaîne' };
+const REGLES = { mot: 'Chacun découvre le mot à son tour et donne un seul mot d\'indice. Le dernier répond seul.', dessin: 'Le premier dessine, le suivant devine, et ainsi de suite. Il faut retomber sur le mot du départ.', bombe: 'Chacun a un bout du mode d\'emploi. Dites-lui quel fil couper.', compte: 'Comptez de 1 à 15 à voix haute, les yeux fermés. Jamais deux en même temps, jamais deux fois de suite le même.', chaine: 'Cinq bonnes réponses d\'affilée. Une erreur, et on repart à zéro.' };
 
 async function partie() {
   G.enJeu = true; G.tour = 0; G.chutes = 0; G.audimat = 12; G.partie++; G.journal = []; G.repeche = false; G.happening = false; G.forces = null;
@@ -90,7 +90,7 @@ const choisirEquipe = () => {
 };
 const canapeDe = eq => jouants().filter(p => !eq.includes(p));
 async function epreuve(nom) {
-  const eq = choisirEquipe(); if (nom == 'canape' && canapeDe(eq).filter(p => !p.robot || 1).length < 2) nom = 'mot'; if ((nom == 'compte' || nom == 'chaine') && !canapeDe(eq).length) nom = 'mot';
+  const eq = choisirEquipe(); if ((nom == 'compte' || nom == 'chaine') && !canapeDe(eq).length) nom = 'mot';
   G.equipe = eq; const cartes = eq.map(carte), titre = EPREUVES[nom];
   await parle('equipe', dit('equipe'), DUREE.equipe, { equipe: cartes }, { pour: p => eq.includes(p) ? { ecran: 'attente', titre: 'C\'est à toi !', texte: 'Lève-toi et va sur le plateau. Si vous ratez, l\'un de vous tombe.', alerte: true } : null });
   await parle('regle', dit(nom), DUREE.regle, { epreuve: nom, titre, regle: REGLES[nom], equipe: cartes });
@@ -143,18 +143,6 @@ const JEUX = {
     const juge = ok => { if (montre) return; montre = { ok, r: q[1], nom: eq[i % eq.length].nom }; n = ok ? n + 1 : 0; rec = Math.max(rec, n); tMontre = Date.now() + 1900 / VITE; diffuse() };
     await phase({ type: 'chaine', tele: () => ({ equipe, n, but: 5, question: q[0], joueur: carte(eq[i % eq.length]), montre, arbitre: carte(arb) }), pour: p => p == arb ? { ecran: 'arbitre', titre: q[0], reponse: q[1], texte: `C'est à ${eq[i % eq.length].nom} de répondre.`, oui: 'Bonne réponse', non: 'Faux ou trop long', bloque: !!montre } : eq[i % eq.length] == p ? { ecran: 'attente', titre: 'C\'est à toi !', texte: 'Réponds à voix haute.', alerte: true } : null, action: (p, a) => { if (p == arb) { if (a.type == 'oui') juge(true); if (a.type == 'non') juge(false) } }, robot: p => { if (p == arb) boucle(() => { if (n >= 5) return false; juge(Math.random() < .78); return true }, 3500) } }, DUREE.chaine, () => { if (montre && Date.now() > tMontre) { if (n >= 5) return true; montre = null; i++; q = pioche('question', C.QUESTIONS, x => x[0]); diffuse() } return false });
     G.bilan = { score: `${rec} d'affilée` }; return n >= 5;
-  },
-  async canape(eq, equipe) {
-    let bons = 0; const canape = canapeDe(eq), res = []; G.bilan = { res };
-    for (let t = 0; t < 3; t++) {
-      const s = pioche('canape', C.SONDAGES, x => x.q), opts = s.o.length ? s.o.map((x, i) => ({ id: 'o' + i, nom: x })) : melange(jouants()).slice(0, 4).map(p => ({ ...carte(p) })), votes = {};
-      await phase({ type: 'canape', tele: () => ({ equipe, etape: 'vote', question: s.q, options: opts, n: t + 1, bons, recus: Object.keys(votes).length, total: canape.length }), pour: p => canape.includes(p) ? { ecran: 'choix', titre: s.q, sousTitre: 'Donne ton avis, il n\'y a pas de bonne réponse. L\'équipe devra deviner ce que vous avez le plus choisi.', options: opts, choisi: votes[p.id] ? [votes[p.id]] : [], max: 1 } : { ecran: 'attente', titre: 'Le canapé donne son avis', texte: 'Attends. Tu devras deviner la réponse que les joueurs assis ont le plus choisie.' }, action: (p, a) => { if (canape.includes(p) && a.type == 'choix' && opts.some(o => o.id == a.ids?.[0])) votes[p.id] = a.ids[0] }, robot: p => { if (canape.includes(p)) votes[p.id] = opts[Math.random() < .6 ? 0 : Math.floor(Math.random() * opts.length)].id } }, DUREE.canapeVote, () => canape.every(p => votes[p.id]));
-      const nb = {}; Object.values(votes).forEach(v => nb[v] = (nb[v] || 0) + 1); const mx = Math.max(0, ...Object.values(nb)), tete = opts.filter(o => mx && nb[o.id] == mx).map(o => o.id), porte = eq[(t + G.tour) % eq.length]; let r = null;
-      await phase({ type: 'canape', tele: () => ({ equipe, etape: 'reponse', question: s.q, options: opts, porte: carte(porte), n: t + 1, bons }), pour: p => p == porte ? { ecran: 'choix', titre: s.q, sousTitre: 'Pas ton avis à toi ! Quelle réponse les joueurs assis ont-ils le plus choisie ?', options: opts, choisi: [], max: 1, direct: true } : eq.includes(p) ? { ecran: 'attente', titre: 'Concertez-vous', texte: `${porte.nom} donne la réponse.` } : null, action: (p, a) => { if (p == porte && a.type == 'choix' && opts.some(o => o.id == a.ids?.[0])) r = a.ids[0] }, robot: p => { if (p == porte) r = Math.random() < .75 && tete.length ? tete[0] : hasard(opts).id } }, DUREE.canapeReponse, () => r);
-      const ok = tete.includes(r); if (ok) bons++; res.push({ q: s.q, ok });
-      await phase({ type: 'canape', tele: () => ({ equipe, etape: 'revele', question: s.q, options: opts.map(o => ({ ...o, voix: nb[o.id] || 0, tete: tete.includes(o.id) })), choix: r, ok, n: t + 1, bons }) }, 8); if (bons == 2 || t + 1 - bons == 2) break;
-    }
-    return bons >= 2;
   },
 };
 const arbitre = eq => { const c = canapeDe(eq), h = c.filter(p => !p.robot); return hasard(h.length ? h : c) };

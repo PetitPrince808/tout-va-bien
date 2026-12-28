@@ -94,47 +94,6 @@ Dans quelle ville se trouve la statue de la Liberté la plus célèbre ?|New Yor
 Quel est le contraire de « horizontal » ?|Vertical
 Combien de secondes dans cinq minutes ?|300`.split('\n').map(l => l.split('|'));
 
-// Le Canapé a parlé. Sans réponses proposées, ce sont quatre prénoms de la soirée.
-exports.SONDAGES = `Qui tiendrait le moins longtemps sur une île déserte ?
-Qui arriverait en retard à son propre mariage ?
-Qui serait le pire espion ?
-Qui ferait le meilleur cambrioleur ?
-Qui survivrait à une invasion de zombies ?
-Qui dépenserait un million en une semaine ?
-Qui a le plus de chances de finir à la télé ?
-Qui va s'endormir en premier ce soir ?
-Qui mangerait la dernière part sans demander ?
-Qui négocierait le prix d'une baguette ?
-Qui se perdrait avec un GPS ?
-Qui pleure devant les dessins animés ?
-Qui garde le mieux un secret ?
-Qui ment le mieux, là, tout de suite ?
-Qui achèterait la moumoute de Johnny ?
-Qui finirait la soirée à danser sur une table ?
-Qui répond aux messages trois jours après ?
-Qui rirait au mauvais moment ?
-Qui entrerait dans une secte par politesse ?
-Qui deviendrait ami avec son cambrioleur ?
-Qui parle le plus à un animal ou à une plante ?
-Qui ferait semblant d'avoir compris la règle ?
-Qui gagnerait au bras de fer ?
-Qui oublierait les cadeaux à la maison ?
-À qui confierais-tu ton code de carte bleue ?
-À qui ne confierais-tu jamais ton chien ?
-Qui tricherait au Monopoly ?
-Qui raconte toujours la même histoire ?
-Qui survivrait le moins longtemps sans téléphone ?
-Qui ferait le meilleur présentateur à la place de Johnny ?
-Le pire cadeau à offrir ?|Un aspirateur|Des chaussettes|Sa propre photo encadrée|Un bon pour un câlin
-Le plus insupportable au cinéma ?|Celui qui parle|Celui qui mange|Celui qui explique le film|Celui qui ronfle
-La pire excuse pour un retard ?|Les bouchons|Le réveil|Le chat|« Je suis parti, là »
-Le vrai bruit de l'enfer ?|Une perceuse le dimanche|Un moustique la nuit|Un réveil oublié|Quelqu'un qui mâche
-Que sauver en premier d'un incendie ?|Le téléphone|Le frigo|Les photos|La télé
-Le pire voisin ?|Le batteur|Le bricoleur|Le curieux|Le chanteur de douche
-Que ferait Johnny avec un million ?|Une nouvelle moumoute|Un disque|Une statue de lui|Rembourser sa mère
-Le plus grand mensonge ?|« J'arrive dans cinq minutes »|« J'ai lu les conditions »|« Un dernier verre »|« C'était délicieux »
-Le superpouvoir le plus inutile ?|Parler aux pigeons|Voler à dix centimètres du sol|Être invisible dans le noir|Deviner l'heure à dix minutes près
-Le pire endroit pour un premier rendez-vous ?|Un enterrement|Une déchetterie|Chez ses parents|Un péage`.split('\n').map(l => { const [q, ...o] = l.split('|'); return { q, o } });
 
 exports.CONTRATS = {
   taupe: { nom: 'La Taupe', texte: 'À chaque épreuve ratée, la production te révèle en secret le camp d\'un joueur. Si tu parles trop, les Acteurs te feront taire.' },
@@ -156,7 +115,6 @@ exports.REPLIQUES = {
   bombe: ['Une bombe est accrochée à ma moumoute. Dites-lui quel fil couper. Vite. Elle est en location !'],
   compte: ['Comptez jusqu\'à quinze. Jamais deux à la fois, jamais deux fois de suite le même. Ma mère y arrive.'],
   chaine: ['Cinq bonnes réponses d\'affilée. Une erreur, et on repart à zéro. Comme moi en 1994.'],
-  canape: ['On a posé des questions au canapé. À vous de deviner ce qu\'il a répondu !'],
   reussi: ['Réussi ! L\'audimat grimpe ! On a dû réveiller quelqu\'un !', 'Bravo ! Même le technicien a levé les yeux de son sandwich !', 'Magnifique ! Le public vous aime ! Il va donc pouvoir éliminer quelqu\'un.'],
   rate: ['Raté. L\'audimat s\'effondre. Même ma mère a changé de chaîne.', 'C\'était… comment dire… C\'était mauvais.', 'Aïe. La production vient de poser son café. C\'est jamais bon signe.'],
   debat: ['Le public a la parole. Accusez, mentez, pleurez. Mais faites court, on a une page de pub.', 'C\'est l\'heure de vous dire vos quatre vérités. Ou quatre mensonges, on ne vérifie pas.', 'Il y a un traître parmi vous. Et il trouve mes blagues très drôles. C\'est suspect.'],

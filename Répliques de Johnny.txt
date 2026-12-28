@@ -44,9 +44,6 @@ Comptez jusqu'à quinze. Jamais deux à la fois, jamais deux fois de suite le m�
 chaine-1.mp3
 Cinq bonnes réponses d'affilée. Une erreur, et on repart à zéro. Comme moi en 1994.
 
-canape-1.mp3
-On a posé des questions au canapé. À vous de deviner ce qu'il a répondu !
-
 reussi-1.mp3
 Réussi ! L'audimat grimpe ! On a dû réveiller quelqu'un !
 
